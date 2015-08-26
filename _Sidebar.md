@@ -6,6 +6,6 @@
 ---
 
 ##### Reference
-[Shinobi Trait](Shinobi-Trait)
-[Role Permissions](Role-Permissions)
-[Example Middleware](Example-Middleware)
+- [Shinobi Trait](Shinobi-Trait)
+- [Role Permissions](Role-Permissions)
+- [Example Middleware](Example-Middleware)
