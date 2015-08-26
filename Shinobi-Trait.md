@@ -1,11 +1,11 @@
 The following methods will become available from your User model.
 
-- [is($roleSlug)](#isroleslug)
-- [can($permission)](#canpermission)
-- [assignRole($roleId)](#assignroleroleid)
-- [revokeRole($roleId)](#revokeroleroleid)
-- [revokeAllRoles()](#revokeallroles)
-- [syncRoles([$roleIds])](#syncrolesroleids)
+- [`is($roleSlug)`](#isroleslug)
+- [`can($permission)`](#canpermission)
+- [`assignRole($roleId)`](#assignroleroleid)
+- [`revokeRole($roleId)`](#revokeroleroleid)
+- [`revokeAllRoles()`](#revokeallroles)
+- [`syncRoles([$roleIds])`](#syncrolesroleids)
 
 is($roleSlug)
 -------------
