@@ -9,4 +9,4 @@
 - [Shinobi Trait](Shinobi-Trait)
 - [Role Permissions](Role-Permissions)
 - [Facade Reference](Facade-Reference)
-- [Example Middleware](Example-Middleware)
+- [Template Helpers](Template-Helpers)
