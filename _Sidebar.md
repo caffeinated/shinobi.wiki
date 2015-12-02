@@ -8,5 +8,5 @@
 ##### Reference
 - [Shinobi Trait](Shinobi-Trait)
 - [Role Permissions](Role-Permissions)
-- [Shinobi Facade](Facade-Reference)
+- [Facade Reference](Facade-Reference)
 - [Example Middleware](Example-Middleware)
