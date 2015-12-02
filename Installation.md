@@ -12,6 +12,12 @@ Service Provider
 'Caffeinated\Shinobi\ShinobiServiceProvider'
 ```
 
+Facade
+------
+```php
+'Shinobi' => Caffeinated\Shinobi\Facades\Shinobi::class,
+```
+
 Migrations
 ----------
 You'll need to run the provided migrations against your database. Publish the migration files using the `vendor:publish` Artisan command and run `migrate`:
