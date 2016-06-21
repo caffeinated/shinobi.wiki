@@ -18,6 +18,12 @@ Facade
 'Shinobi' => Caffeinated\Shinobi\Facades\Shinobi::class,
 ```
 
+config/auth.php (Laravel 5.2)
+-----
+```php
+'model' => App\User::class,
+```
+
 Migrations
 ----------
 You'll need to run the provided migrations against your database. Publish the migration files using the `vendor:publish` Artisan command and run `migrate`:
