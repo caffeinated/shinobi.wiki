@@ -18,11 +18,6 @@ Facade
 'Shinobi' => Caffeinated\Shinobi\Facades\Shinobi::class,
 ```
 
-config/auth.php (Laravel 5.2)
------
-```php
-'model' => App\User::class,
-```
 
 Migrations
 ----------
