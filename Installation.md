@@ -9,7 +9,7 @@ Once this operation is complete, simply add the service provider to your project
 Service Provider
 ----------------
 ```php
-'Caffeinated\Shinobi\ShinobiServiceProvider'
+Caffeinated\Shinobi\ShinobiServiceProvider::class,
 ```
 
 Facade
@@ -24,6 +24,6 @@ Migrations
 You'll need to run the provided migrations against your database. Publish the migration files using the `vendor:publish` Artisan command and run `migrate`:
 
 ```
-php artisan vendor:publish
+php artisan vendor:publish --provider="Caffeinated\Shinobi\ShinobiServiceProvider"
 php artisan migrate
 ```
