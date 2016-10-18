@@ -18,7 +18,14 @@ Facade
 'Shinobi' => Caffeinated\Shinobi\Facades\Shinobi::class,
 ```
 
+Then open the Kernel.php file in app\Http\Kernel.php and add this to user it as middleware : 
 
+routeMiddleware
+--------------------
+```php
+ 'roleshinobi' => \Caffeinated\Shinobi\Middleware\UserHasRole::class,
+ 'permissionshinobi' => \Caffeinated\Shinobi\Middleware\UserHasPermission::class,
+```
 Migrations
 ----------
 You'll need to run the provided migrations against your database. Publish the migration files using the `vendor:publish` Artisan command and run `migrate`:
