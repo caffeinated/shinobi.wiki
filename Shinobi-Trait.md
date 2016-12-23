@@ -1,18 +1,18 @@
 The following methods will become available from your User model.
 
-- [`is($roleSlug)`](#isroleslug)
+- [`isRole($roleSlug)`](#isroleroleslug)
 - [`can($permission)`](#canpermission)
 - [`assignRole($roleId)`](#assignroleroleid)
 - [`revokeRole($roleId)`](#revokeroleroleid)
 - [`revokeAllRoles()`](#revokeallroles)
 - [`syncRoles([$roleIds])`](#syncrolesroleids)
 
-is($roleSlug)
+isRole($roleSlug)
 -------------
 Checks if the user is under the given role.
 
 ```php
-Auth::user()->is('administrator');
+Auth::user()->isRole('administrator');
 ```
 
 You may also use magic methods:
