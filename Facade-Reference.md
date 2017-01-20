@@ -2,7 +2,7 @@ The Caffeinated Shinobi package comes with a handy Facade to make checking for r
 
 - [`Shinobi::can($permissions)`](#shinobicanpermissions)
 - [`Shinobi::canAtLeast($permissions)`](#shinobicanatleastpermissions)
-- [`Shinobi::is($role)`](#shinobiisrole)
+- [`Shinobi::isRole($role)`](#shinobiisrolerole)
 
 ## Shinobi::can($permissions)
 Checks if the current user can perform the provided permissions.
@@ -42,7 +42,7 @@ if (Shinobi::canAtLeast(['edit.blog.post', 'create.blog.post'])) {
 }
 ```
 
-## Shinobi::is($role)
+## Shinobi::isRole($role)
 Checks if the current user has the given role.
 
 ### Parameters
@@ -53,7 +53,7 @@ Checks if the current user has the given role.
 
 ### Example
 ```php
-if (Shinobi::is('admin')) {
+if (Shinobi::isRole('admin')) {
     // Do whatever
 }
 ```
