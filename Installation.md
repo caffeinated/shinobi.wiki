@@ -20,12 +20,15 @@ Facade
 
 Then open the Kernel.php file in app\Http\Kernel.php and add this to user it as middleware : 
 
-routeMiddleware
---------------------
+Middleware
+----------
+Shinobi provides middleware that you may assign to specific routes in your application. To register, simply append the following middleware to your `app/Http/Kernel.php` file under the `$routeMiddleware` property.
+
 ```php
  'has.role' => \Caffeinated\Shinobi\Middleware\UserHasRole::class,
  'has.permission' => \Caffeinated\Shinobi\Middleware\UserHasPermission::class,
 ```
+
 Migrations
 ----------
 You'll need to run the provided migrations against your database. Publish the migration files using the `vendor:publish` Artisan command and run `migrate`:
