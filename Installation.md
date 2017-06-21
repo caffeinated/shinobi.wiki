@@ -23,8 +23,8 @@ Then open the Kernel.php file in app\Http\Kernel.php and add this to user it as 
 routeMiddleware
 --------------------
 ```php
- 'role' => \Caffeinated\Shinobi\Middleware\UserHasRole::class,
- 'permission' => \Caffeinated\Shinobi\Middleware\UserHasPermission::class,
+ 'has.role' => \Caffeinated\Shinobi\Middleware\UserHasRole::class,
+ 'has.permission' => \Caffeinated\Shinobi\Middleware\UserHasPermission::class,
 ```
 Migrations
 ----------
