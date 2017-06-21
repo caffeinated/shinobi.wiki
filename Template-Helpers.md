@@ -3,7 +3,7 @@ Shinobi comes bundled with custom template methods to easily check for permissio
 `can($permissions)`
 -------------------
 
-```html
+```php
 @can('create.blog.post')
     Do whatever
 @else
@@ -14,7 +14,7 @@ Shinobi comes bundled with custom template methods to easily check for permissio
 `canatleast($permissions)`
 --------------------------
 
-```html
+```php
 @canatleast(['edit.blog.post', 'create.blog.post'])
     Do whatever
 @else
@@ -25,7 +25,7 @@ Shinobi comes bundled with custom template methods to easily check for permissio
 `role($role)`
 -------------
 
-```html
+```php
 @role('admin')
     Do whatever
 @else
